@@ -132,6 +132,14 @@ Analyze a video from URL and return JSON response.
 ### `GET /report`
 Generate a downloadable HTML report for a video URL.
 
+## Sample Report Output
+
+<img width="603" height="954" alt="image" src="https://github.com/user-attachments/assets/4b42b4da-c1f4-4b4d-bb49-c53a02f3e41b" />
+
+
+The HTML report provides a clean, printable summary of video analysis results with color-coded health scores and actionable recommendations.
+
+
 **Parameters:**
 - `url` (required): Video URL to analyze
 - `deepAnalysis` (optional): Set `true` for audio level analysis (slower)
