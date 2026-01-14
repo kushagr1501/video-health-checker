@@ -1,0 +1,18 @@
+{
+  "name": "video-health-checker",
+  "version": "1.0.0",
+  "description": "Video validation API - check video health before expensive AI processing",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": ["video", "ffmpeg", "validation", "preprocessing"],
+  "author": "Kushagr Sharma",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.5",
+    "uuid": "^9.0.0"
+  }
+}
